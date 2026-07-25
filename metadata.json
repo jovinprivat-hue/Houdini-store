@@ -1,0 +1,6 @@
+{
+  "name": "Houdini - Mode & Vêtements Tendance",
+  "description": "Boutique en ligne de prêt-à-porter haut de gamme avec panier interactif, filtres avancés, aperçu rapide et module de commande.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
